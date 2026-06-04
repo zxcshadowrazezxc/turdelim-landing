@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТурДелим — Путешествуйте вместе, платите поровну</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Навигация и Логотип -->
+    <nav class="bg-white shadow-sm fixed w-full z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <!-- Логотип (SVG иконка) -->
+                <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span class="text-2xl font-bold text-gray-900">ТурДелим</span>
+            </div>
+            <a href="#survey" class="hidden md:block bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition">Пройти опрос</a>
+        </div>
+    </nav>
+
+    <!-- 1. Первый экран -->
+    <header class="gradient-bg text-white pt-32 pb-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Путешествуйте вместе,<br>платите поровну.</h1>
+            <p class="text-xl md:text-2xl text-blue-100 mb-8 max-w-2xl mx-auto">Первое туристическое приложение, которое не только подбирает туры, но и автоматически делит счет между всеми участниками поездки.</p>
+            <a href="#survey" class="bg-white text-blue-600 px-8 py-4 rounded-full text-lg font-bold shadow-lg hover:bg-gray-100 transition transform hover:scale-105 inline-block">Принять участие в опросе</a>
+        </div>
+    </header>
+
+    <!-- 2. О проекте -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6 text-gray-900">Что такое ТурДелим?</h2>
+            <p class="text-lg text-gray-600 leading-relaxed">
+                Это мобильное приложение, которое объединяет удобный каталог туристических направлений с умным финансовым помощником. Мы создали его для тех, кто ценит свое время и нервы при организации совместного отдыха.
+            </p>
+        </div>
+    </section>
+
+    <!-- 3. Проблема -->
+    <section class="py-16 px-4 bg-red-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8 text-center text-gray-900">Знакомая ситуация?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">😓</div>
+                    <h3 class="font-bold text-lg mb-2">Неловкие напоминания</h3>
+                    <p class="text-gray-600">Стыдно постоянно спрашивать друзей: "Ну когда ты уже скинешь за отель?"</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">🧮</div>
+                    <h3 class="font-bold text-lg mb-2">Сложные расчеты</h3>
+                    <p class="text-gray-600">Кто оплатил ужин, кто такси, а кто забыл учесть свою долю в общих расходах.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">⏳</div>
+                    <h3 class="font-bold text-lg mb-2">Потерянное время</h3>
+                    <p class="text-gray-600">Часы, потраченные на сведение дебета с кредитом в заметках телефона.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Решение -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-bold mb-6 text-gray-900">Наше решение</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-3 text-xl">✓</span>
+                        <p><strong>Автоматический расчет:</strong> Приложение само делит стоимость тура на равные (или заданные) доли.</p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-3 text-xl">✓</span>
+                        <p><strong>Умные уведомления:</strong> Мягкие напоминания об оплате приходят от имени приложения, снимая неловкость.</p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-3 text-xl">✓</span>
+                        <p><strong>Прозрачность:</strong> Вся история расходов видна каждому участнику поездки в реальном времени.</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 bg-blue-100 rounded-2xl p-8 flex items-center justify-center">
+                <!-- Плейсхолдер для скриншота приложения -->
+                <div class="bg-white p-6 rounded-xl shadow-lg w-full max-w-xs text-center">
+                    <div class="text-5xl mb-4">📱</div>
+                    <p class="font-bold text-gray-800">Интерфейс приложения</p>
+                    <p class="text-sm text-gray-500 mt-2">Здесь будет скриншот вашего мобильного приложения</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Для кого проект -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-10 text-gray-900">Для кого создан ТурДелим</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 class="font-bold text-xl mb-2 text-blue-600">Компании друзей</h3>
+                    <p class="text-gray-600">Которые регулярно ездят в совместные отпуска и хотят сохранить дружбу и деньги.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 class="font-bold text-xl mb-2 text-blue-600">Семьи</h3>
+                    <p class="text-gray-600">Для удобного планирования бюджета и контроля расходов на крупную поездку.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 class="font-bold text-xl mb-2 text-blue-600">Корпоративные группы</h3>
+                    <p class="text-gray-600">Коллеги, организующие тимбилдинги или совместные выезды с прозрачной отчетностью.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Ключевые возможности -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-10 text-center text-gray-900">Ключевые возможности</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600 text-2xl">🌍</div>
+                    <div>
+                        <h4 class="font-bold text-lg">Каталог туров</h4>
+                        <p class="text-gray-600">Выбор проверенных направлений и отелей.</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600 text-2xl">⚖️</div>
+                    <div>
+                        <h4 class="font-bold text-lg">Деление счета</h4>
+                        <p class="text-gray-600">Гибкая настройка долей оплаты для каждого участника.</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600 text-2xl">🔔</div>
+                    <div>
+                        <h4 class="font-bold text-lg">Push-напоминания</h4>
+                        <p class="text-gray-600">Автоматические и тактичные уведомления о задолженностях.</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600 text-2xl">📊</div>
+                    <div>
+                        <h4 class="font-bold text-lg">История операций</h4>
+                        <p class="text-gray-600">Полная прозрачность: кто, когда и сколько заплатил.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Блок анкеты (ОБЯЗАТЕЛЬНЫЙ) -->
+    <section id="survey" class="py-20 px-4 gradient-bg text-white">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Помогите нам создать идеальный продукт!</h2>
+            <p class="text-xl text-blue-100 mb-8">Мы проверяем наши гипотезы и хотим узнать ваше мнение о совместных поездках. Это займет всего 2 минуты, но сильно поможет развитию проекта ТурДелим.</p>
+            <a href="https://forms.yandex.ru/cloud/6a0c5d69eb61463568e0fb56/" target="_blank" class="bg-white text-blue-600 px-10 py-4 rounded-full text-xl font-bold shadow-xl hover:bg-gray-100 transition transform hover:scale-105 inline-block">
+                Пройти короткий опрос 📝
+            </a>
+            <p class="mt-4 text-sm text-blue-200">Ваши ответы анонимны и будут использованы только для улучшения приложения.</p>
+        </div>
+    </section>
+
+    <!-- 8. Контакты / Финальный экран -->
+    <footer class="bg-gray-900 text-gray-300 py-12 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="flex justify-center items-center space-x-2 mb-6">
+                <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span class="text-2xl font-bold text-white">ТурДелим</span>
+            </div>
+            <p class="mb-8 max-w-md mx-auto">Делаем совместные путешествия легкими, прозрачными и бесконфликтными.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 mb-8">
+                <a href="https://forms.yandex.ru/cloud/6a0c5d69eb61463568e0fb56/" target="_blank" class="border border-blue-400 text-blue-400 px-6 py-2 rounded-full hover:bg-blue-400 hover:text-white transition">Пройти опрос</a>
+                <a href="mailto:contact@turdelim.app" class="border border-gray-600 text-gray-400 px-6 py-2 rounded-full hover:bg-gray-700 hover:text-white transition">Написать нам</a>
+            </div>
+            
+            <p class="text-sm text-gray-500">© 2024 ТурДелим. Учебный проект по мобильной разработке.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
